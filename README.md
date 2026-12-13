@@ -11,4 +11,4 @@
 | TP VNC | https://github.com/Khadyjadiaw/tpvnc |
 | TP noVNC | https://github.com/Khadyjadiaw/tpnovnc |
 | TP DHCP (Kea) | https://github.com/Khadyjadiaw/tpdhcp |
-
+| TP DNS | https://github.com/Khadyjadiaw/tpdns |
